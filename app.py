@@ -68,7 +68,7 @@ def predict(image):
 @st.cache_resource                             
 def load_llm():
     return ChatOpenAI(
-        model="llama-3.1-8b-instant",
+        model="openai/gpt-oss-20b",
         api_key=api_key,
         base_url="https://api.groq.com/openai/v1"
     )
